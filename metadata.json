@@ -1,0 +1,6 @@
+{
+  "name": "ALMAZ CHICKEN Dashboard",
+  "description": "Premium, modern dashboard for ALMAZ CHICKEN, a halal culinary ecosystem based on AI and Shariah accounting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

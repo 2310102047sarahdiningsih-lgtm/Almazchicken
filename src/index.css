@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-almaz-green: #0F5132;
+  --color-almaz-green-light: #1c754d;
+  --color-almaz-green-dark: #0a3320;
+  --color-almaz-gold: #D4AF37;
+  --color-almaz-gold-light: #e6c24c;
+  --color-almaz-gold-dark: #b39127;
+  --color-almaz-emerald: #0F5132;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+/* Base custom styles to give the Vercel-like sleek card styling */
+@layer base {
+  body {
+    @apply bg-[#fbfbfa] text-zinc-900 antialiased selection:bg-almaz-gold/20 selection:text-almaz-green-dark;
+  }
+}
+
+.premium-glass {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(15, 81, 50, 0.08);
+}
+
+.premium-shadow {
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.02), 0 1px 2px -1px rgba(0, 0, 0, 0.02);
+}
+
+.premium-border {
+  border: 1px solid rgba(15, 81, 50, 0.08);
+}
+
